@@ -1,2 +1,2 @@
-The agents are using Serilog for logging. You can use console, rolling files, or application insights sinks.
+The agents are using [Serilog](https://github.com/serilog/serilog) for logging. You can use console, rolling files, or application insights sinks.
 For details how to do so see https://github.com/serilog/serilog-settings-configuration/blob/master/README.md
